@@ -12,7 +12,7 @@
     "elliptic": "^6.6.1",
     "eslint": "^8.18.0",
     "eslint-plugin-react-hooks": "0.0.0-33c3af284",
-    "follow-redirects": "^1.15.1",
+    "follow-redirects": "^1.16.3",
     "gsap": "^3.10.4",
     "hosted-git-info": "^5.0.0",
     "ini": "^3.0.0",
